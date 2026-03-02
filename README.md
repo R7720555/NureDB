@@ -73,7 +73,7 @@ Press CTRL+C to quit
 Once running, connect to NeurDB using your preferred PostgreSQL client:
 
 ```bash
-psql -h localhost -p 5432 -U postgres -d neurdb
+psql -h localhost -p 5432 -U neurdb -d neurdb
 ```
 
 
